@@ -1,6 +1,6 @@
 # Natal Chart Wheel Component
 
-A natal chart wheel web component that draws every planet, house cusp and aspect from a birth date, time and city, built by RoxyAPI. It is part of [`@roxyapi/ui`](https://roxyapi.com/ui), the UI components for RoxyAPI: one API key across 18+ insight domains, from Western and Vedic astrology to Human Design, tarot and numerology.
+A natal chart wheel web component that draws every planet, house cusp and aspect from a birth date, time and city, built by RoxyAPI. It is part of [`@roxyapi/ui`](https://roxyapi.com/ui), the UI components for RoxyAPI: one API key across 18+ insight domains, from Western and Vedic astrology to Human Design, tarot and numerology. A free daily allowance, no account needed; plans from $39 a month for every domain.
 
 [![Natal chart wheel drawn by the roxy-natal-chart web component](assets/preview.png)](https://roxyapi.com/ui)
 
